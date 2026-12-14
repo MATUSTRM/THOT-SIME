@@ -1,25 +1,41 @@
-using System.Collections;
-using System.Collections.Generic;
+
 using UnityEngine;
+
 public class Text_bandera : MonoBehaviour
 {
-    public TextMesh texto_mesh;
-    private string mensaje;
+    [Header("Referencias")]
+    [SerializeField] private TextMesh texto_mesh;
 
-    // Start is called before the first frame update
-    void Start()
+    [Header("Configuracion")]
+    [SerializeField] private string mensaje = "";
+
+    private void Awake()
+    {
+        // Buscar el TextMesh si no fue asignado
+        if (texto_mesh == null)
+        {
+            texto_mesh = GetComponentInChildren<TextMesh>();
+        }
+    }
+
+    private void Start()
     {
         cambiar_Texto(mensaje);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
     public void cambiar_Texto(string texto)
     {
-        texto_mesh.text = texto.ToString();
+        if (texto_mesh == null)
+        {
+            Debug.LogError(
+                "Text_bandera: No se encontro TextMesh en " + gameObject.name,
+                this
+            );
+
+            return;
+        }
+
+        texto_mesh.text = texto ?? "";
     }
 
     public void destruir()

@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Crosshair
   m_EditorClassIdentifier: 
   cursorTexture: {fileID: 2800000, guid: 9e75219249a7dd440afc91c91f2ea0e1, type: 3}
-  cursorhotspot: {x: 540, y: 540}
+  cursorhotspot: {x: 50, y: 50}

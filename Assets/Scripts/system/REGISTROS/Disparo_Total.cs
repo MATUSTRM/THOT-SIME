@@ -6,7 +6,7 @@ public class Disparo_Total : MonoBehaviour
     public TextMeshProUGUI t_total_disparos;
     private void Start()
     {
-        ControlesPlayer.Instance.onShoot.AddListener(ContarDisparo);
+        
     }
 
     public void ContarDisparo()
