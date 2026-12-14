@@ -3090,28 +3090,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76e41a6d576d86f46bb93284be8996de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  onShoot:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: Disparo_Total, Assembly-CSharp
-        m_MethodName: ContarDisparo
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+  movimientoAction: {fileID: -4206862447034402269, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
+  saltoAction: {fileID: 2445261254011778539, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
+  disparoAction: {fileID: -156341238160026664, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
+  aceleracion: 80
+  desaceleracion: 60
   puedeDisparar: 1
   puedeMoverse: 1
   puedeSaltar: 1
   isOnPlatform: 0
-  platformRB: {fileID: 0}
-  botonDisparo: 323
-  botonSalto: 32
+  platformRB: {fileID: 2638056160453977872}
   layerPiso:
     serializedVersion: 2
     m_Bits: 64
@@ -3121,7 +3109,13 @@ MonoBehaviour:
   sonidoSalto: {fileID: 8300000, guid: 4431f52018d32894cb075b2d08377d6c, type: 3}
   sonidoAterrizaje: {fileID: 8300000, guid: 7e9189cc59f702146b216600c553fa2b, type: 3}
   sonidosPasos: {fileID: 11400000, guid: 5f0e3b48a3f62a44aa218de1499982ed, type: 2}
-  tiempoEntrePasos: 0.25
+  tiempoEntrePasos: 0.1
+  onShootUnity:
+    m_PersistentCalls:
+      m_Calls: []
+  onJumpUnity:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!50 &2406012850239111944
 Rigidbody2D:
   serializedVersion: 5
@@ -3207,6 +3201,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b48c6a186b28acf42be1222a0cc447ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  aimMouse: {fileID: -8790071971141582117, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
+  aimGamepad: {fileID: 3448987430950173823, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
   sonidosDisparo: {fileID: 11400000, guid: add9a8293453b584d83a6b260abd6892, type: 2}
   balaPrefab: {fileID: 289006010975874991, guid: 1b5272993e48ab549b294aa090b6b8f9, type: 3}
   muzzleFlash: {fileID: 3546439131017204523, guid: 40a08baf59463624fb1454e9247b5890, type: 3}
@@ -3215,6 +3211,8 @@ MonoBehaviour:
   tiempoCadencia: 0.12
   fuerzaCadencia: 10
   seguirMouse: 1
+  seguirAnalogo: 1
+  zonaMuerta: 0.2
   t: 0
   rb2d: {fileID: 2406012850239111944}
 --- !u!114 &1576500627658760254
@@ -3247,7 +3245,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
-        m_MethodName: PlayOneShot
+        m_MethodName: 
         m_Mode: 2
         m_Arguments:
           m_ObjectArgument: {fileID: 8300000, guid: 73216ffe93dada2479eb457a20a4d267, type: 3}
@@ -3277,7 +3275,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
-        m_MethodName: PlayOneShot
+        m_MethodName: 
         m_Mode: 2
         m_Arguments:
           m_ObjectArgument: {fileID: 8300000, guid: 688f981eb2e53af4696d4afaf0176ddc, type: 3}
@@ -3289,7 +3287,7 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
-        m_MethodName: Stop
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

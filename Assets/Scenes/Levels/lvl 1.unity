@@ -25674,11 +25674,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!50 &484639419 stripped
-Rigidbody2D:
-  m_CorrespondingSourceObject: {fileID: 2638056160453977872, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-  m_PrefabInstance: {fileID: 1304814605454999723}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &489403225
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -97311,49 +97306,9 @@ PrefabInstance:
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 3842489907759521283, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: platformRB
-      value: 
-      objectReference: {fileID: 484639419}
-    - target: {fileID: 3842489907759521283, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: aceleracion
-      value: 80
-      objectReference: {fileID: 0}
-    - target: {fileID: 3842489907759521283, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: saltoAction
-      value: 
-      objectReference: {fileID: 2445261254011778539, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
-    - target: {fileID: 3842489907759521283, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: disparoAction
-      value: 
-      objectReference: {fileID: -156341238160026664, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
-    - target: {fileID: 3842489907759521283, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: desaceleracion
-      value: 60
-      objectReference: {fileID: 0}
-    - target: {fileID: 3842489907759521283, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: movimientoAction
-      value: 
-      objectReference: {fileID: -4206862447034402269, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
-    - target: {fileID: 3842489907759521283, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: tiempoEntrePasos
-      value: 0.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3842489907759521283, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
       propertyPath: onShoot.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 372293259}
-    - target: {fileID: 6253018453820565940, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: aimMouse
-      value: 
-      objectReference: {fileID: -8790071971141582117, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
-    - target: {fileID: 6253018453820565940, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: m_Enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6253018453820565940, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
-      propertyPath: aimGamepad
-      value: 
-      objectReference: {fileID: 3448987430950173823, guid: b8830672cc301d240b7f27447c5b5971, type: 3}
     - target: {fileID: 9107428696021688519, guid: 76f009ca8b9c68b4280325a121f4bd22, type: 3}
       propertyPath: m_Name
       value: Player
