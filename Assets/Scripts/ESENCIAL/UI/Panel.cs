@@ -5,7 +5,14 @@ using UnityEngine.UI;
 public class Panel : MonoBehaviour
 {
     [Header("UI Focus")]
-    [SerializeField] private Selectable defaultButton;
+    [SerializeField] private Button defaultButton;
+    [SerializeField] private UIFocusManager focusManager;
+
+    private void OnEnable()
+    {
+        if (focusManager != null)
+            focusManager.SetDefaultFocus(defaultButton);
+    }
 
     public void Open()
     {
@@ -22,7 +29,7 @@ public class Panel : MonoBehaviour
         return gameObject.activeSelf;
     }
 
-    public Selectable GetDefaultButton()
+    public Button GetDefaultButton()
     {
         return defaultButton;
     }

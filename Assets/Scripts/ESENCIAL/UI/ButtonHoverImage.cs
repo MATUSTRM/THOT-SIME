@@ -12,16 +12,19 @@ public class ButtonHoverImage : MonoBehaviour,
 
     private void Awake()
     {
-        imagen.enabled = false;
+        if (imagen != null)
+            imagen.enabled = false;
     }
 
     public void OnSelect(BaseEventData eventData)
     {
-        imagen.enabled = true;
+        if (imagen != null)
+            imagen.enabled = true;
     }
 
     public void OnDeselect(BaseEventData eventData)
     {
-        imagen.enabled = false;
+        if (imagen != null)
+            imagen.enabled = false;
     }
 }

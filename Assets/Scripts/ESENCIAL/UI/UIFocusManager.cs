@@ -6,26 +6,34 @@ using System.Collections;
 
 public class UIFocusManager : MonoBehaviour
 {
-    public void SetFocus(Selectable button)
+    public void SetFocus(Button button)
     {
-        if (button == null || !button.IsInteractable())
+        if (button == null || !button.gameObject.activeInHierarchy)
+            return;
+
+        if (!button.interactable)
             return;
 
         StartCoroutine(ApplyFocus(button));
     }
 
-    private IEnumerator ApplyFocus(Selectable button)
+    private IEnumerator ApplyFocus(Button button)
     {
         yield return null;
 
-        if (button == null || !button.isActiveAndEnabled || !button.IsInteractable())
+        if (button == null || !button.gameObject.activeInHierarchy || !button.interactable)
             yield break;
 
-        EventSystem.current.SetSelectedGameObject(null);
-        EventSystem.current.SetSelectedGameObject(button.gameObject);
+        EventSystem es = EventSystem.current;
+
+        if (es == null)
+            yield break;
+
+        es.SetSelectedGameObject(null);
+        es.SetSelectedGameObject(button.gameObject);
     }
 
-    public void SetDefaultFocus(Selectable button)
+    public void SetDefaultFocus(Button button)
     {
         SetFocus(button);
     }

@@ -6,8 +6,11 @@ using UnityEngine.InputSystem;
 
 public class Pause : MonoBehaviour
 {
+    
     [Header("Input")]
     [SerializeField] private InputActionReference pauseAction;
+    [SerializeField] private InputActionReference backAction;
+
 
     [Header("Panels")]
     [SerializeField] private PanelManager panelManager;
@@ -26,6 +29,12 @@ public class Pause : MonoBehaviour
             pauseAction.action.performed += OnPause;
             pauseAction.action.Enable();
         }
+
+        if (backAction != null && backAction.action != null)
+        {
+            backAction.action.performed += OnBack;
+            backAction.action.Enable();
+        }
     }
 
     private void OnDisable()
@@ -41,6 +50,27 @@ public class Pause : MonoBehaviour
             Time.timeScale = 1f;
             estaPausado = false;
         }
+
+        if (backAction != null && backAction.action != null)
+        {
+            backAction.action.performed -= OnBack;
+            backAction.action.Disable();
+        }
+    }
+    
+    private void OnBack(InputAction.CallbackContext context)
+    {
+        if (!estaPausado || panelManager == null)
+            return;
+
+        if (panelManager.CanGoBack)
+        {
+            panelManager.GoBack();
+        }
+        else
+        {
+            Reanudar();
+        }
     }
 
     private void OnPause(InputAction.CallbackContext context)
@@ -51,7 +81,7 @@ public class Pause : MonoBehaviour
         }
         else if (panelManager != null && panelManager.CanGoBack)
         {
-            panelManager.GoBack();
+            Volver();
         }
     }
 
@@ -66,6 +96,14 @@ public class Pause : MonoBehaviour
         panelManager.OpenRootPanel(menuPausa);
 
         Esta_pausado?.Invoke();
+    }
+
+    public void Volver()
+    {
+        if (estaPausado && panelManager != null && panelManager.CanGoBack)
+        {
+            panelManager.GoBack();
+        }
     }
 
     public void Reanudar()

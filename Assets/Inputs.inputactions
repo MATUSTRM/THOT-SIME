@@ -214,12 +214,12 @@
             "actions": [
                 {
                     "name": "Navegate",
-                    "type": "PassThrough",
+                    "type": "Value",
                     "id": "61592d20-8949-46c9-a223-0fa8b5e688b5",
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": true
                 },
                 {
                     "name": "Confirm",
@@ -307,6 +307,15 @@
                     "type": "PassThrough",
                     "id": "3699d44e-4f8e-41b8-8c1f-5805850724c0",
                     "expectedControlType": "Quaternion",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Back",
+                    "type": "Button",
+                    "id": "7b964211-e33a-4d9d-b390-d9e7be62dd98",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
@@ -552,6 +561,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "TrackedDeviceOrientation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "6586af4a-50a1-4736-aca1-5e6a1e6d9f2c",
+                    "path": "<Gamepad>/buttonEast",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Back",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
