@@ -286,7 +286,18 @@
                 {
                     "name": "",
                     "id": "f5d0d8c6-51e3-4e77-a77a-dcf5a1f82929",
-                    "path": "",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Pause",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2e998385-5ca2-4e3d-a5ab-a85dd43566a8",
+                    "path": "<Gamepad>/start",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

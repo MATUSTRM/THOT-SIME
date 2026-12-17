@@ -1,64 +1,91 @@
-using System.Collections;
-using System.Collections.Generic;
+
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.SceneManagement; // Importa el espacio de nombres necesario
+using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
+
 public class Pause : MonoBehaviour
 {
-    public KeyCode botonpausa = KeyCode.Escape;
-    public Panel menuPausa;
-    public GameObject menuOpciones;
-    public UnityEvent Esta_pausado, Esta_reanudado;
+    [Header("Input")]
+    [SerializeField] private InputActionReference pauseAction;
+
+    [Header("Panels")]
+    [SerializeField] private PanelManager panelManager;
+    [SerializeField] private Panel menuPausa;
+
+    [Header("Events")]
+    public UnityEvent Esta_pausado;
+    public UnityEvent Esta_reanudado;
+
     private bool estaPausado = false;
 
-    void Update()
+    private void OnEnable()
     {
-        if (Input.GetKeyDown(botonpausa))
+        if (pauseAction != null && pauseAction.action != null)
         {
-            if (estaPausado)
-            {
-                Reanudar();
-            }
-            else
-            {
-                Pausar();
-            }
+            pauseAction.action.performed += OnPause;
+            pauseAction.action.Enable();
         }
     }
 
-    void Pausar()
+    private void OnDisable()
     {
-        Time.timeScale = 0;
-        menuPausa.gameObject.SetActive(true);
+        if (pauseAction != null && pauseAction.action != null)
+        {
+            pauseAction.action.performed -= OnPause;
+            pauseAction.action.Disable();
+        }
+
+        if (estaPausado)
+        {
+            Time.timeScale = 1f;
+            estaPausado = false;
+        }
+    }
+
+    private void OnPause(InputAction.CallbackContext context)
+    {
+        if (!estaPausado)
+        {
+            Pausar();
+        }
+        else if (panelManager != null && panelManager.CanGoBack)
+        {
+            panelManager.GoBack();
+        }
+    }
+
+    private void Pausar()
+    {
+        if (menuPausa == null || panelManager == null)
+            return;
+
+        Time.timeScale = 0f;
         estaPausado = true;
-        Esta_pausado.Invoke();
+
+        panelManager.OpenRootPanel(menuPausa);
+
+        Esta_pausado?.Invoke();
     }
 
     public void Reanudar()
     {
-        Time.timeScale = 1;
-        menuPausa.gameObject.SetActive(false);
+        if (!estaPausado) return;
+
+        panelManager.CloseAllPanels();
+
+        Time.timeScale = 1f;
         estaPausado = false;
-        Esta_reanudado.Invoke();
-    }
 
-    public void MostrarMenuOpciones()
-    {
-        menuOpciones.SetActive(true);
-    }
-    public void NoMostrarMenuOpciones()
-    {
-        menuOpciones.SetActive(false);
-    }
-
-    public void tiempo_normal()
-    {
-        Time.timeScale = 1;
+        Esta_reanudado?.Invoke();
     }
 
     public void ReiniciarJuego()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-        Debug.Log("El juego se reiniciara...");
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene(
+            SceneManager.GetActiveScene().buildIndex
+        );
     }
 }
