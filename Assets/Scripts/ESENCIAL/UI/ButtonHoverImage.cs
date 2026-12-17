@@ -4,45 +4,23 @@ using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
 public class ButtonHoverImage : MonoBehaviour,
-    IPointerEnterHandler,
-    IPointerExitHandler,
     ISelectHandler,
     IDeselectHandler
 {
     [Header("Imagen")]
     [SerializeField] private Image imagen;
 
-    private void Start()
+    private void Awake()
     {
         imagen.enabled = false;
     }
 
-    public void OnPointerEnter(PointerEventData eventData)
-    {
-        MostrarImagen();
-    }
-
-    public void OnPointerExit(PointerEventData eventData)
-    {
-        OcultarImagen();
-    }
-
     public void OnSelect(BaseEventData eventData)
-    {
-        MostrarImagen();
-    }
-
-    public void OnDeselect(BaseEventData eventData)
-    {
-        OcultarImagen();
-    }
-
-    private void MostrarImagen()
     {
         imagen.enabled = true;
     }
 
-    private void OcultarImagen()
+    public void OnDeselect(BaseEventData eventData)
     {
         imagen.enabled = false;
     }
