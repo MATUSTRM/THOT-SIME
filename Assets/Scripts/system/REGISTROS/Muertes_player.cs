@@ -7,6 +7,7 @@ using UnityEngine;
 public class Muertes_player : MonoBehaviour
 {
     public TextMeshProUGUI T_cant_muertes;
+    [SerializeField] HpSystem hpSystem;
     public int Muertes_totales;
     // Start is called before the first frame update
 
@@ -23,6 +24,8 @@ public class Muertes_player : MonoBehaviour
 
     void OnEnable()
     {
-        HpSystem.ondie += aumentar_muerte;
+        if (hpSystem == null) return;
+        
+        hpSystem.OnDie += aumentar_muerte;
     }
 }

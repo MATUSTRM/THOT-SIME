@@ -1,43 +1,38 @@
 using System;
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Events;
-using TMPro;
-using Unity.VisualScripting;
 
 public class HpSystem : MonoBehaviour, Damagable
 {
     public int hp;
-    
-    public UnityEvent onHit, onMuere;
     public bool destruirAlMorir;
 
-    public static event Action ondie;
+    public event Action OnHit;
+    public event Action OnDie;
+
+    public static event Action OnAnyDie;
+
     public void TakeDamage(int damage)
     {
+        if (hp <= 0) return;
+
         hp -= damage;
         CheckHP();
     }
 
-    void CheckHP()
+    private void CheckHP()
     {
         if (hp > 0)
-            Hit();
+            OnHit?.Invoke();
         else
-            Muere();
+            Die();
     }
 
-    void Hit()
+    private void Die()
     {
-        onHit.Invoke();
-    }
-    void Muere()
-    {
-        onMuere?.Invoke();
-        ondie?.Invoke();
-        if (destruirAlMorir) Destroy(gameObject);
-    }
+        OnDie?.Invoke();
+        OnAnyDie?.Invoke();
 
-
+        if (destruirAlMorir)
+            Destroy(transform.parent.gameObject);
+    }
 }

@@ -6,24 +6,24 @@ using System.Collections.Generic;
 public class CameraShaker : MonoBehaviour
 {
     public List<CinemachineVirtualCamera> virtualCameras;
-    public float shakeDuration = 0.3f; // Duración de la vibración en segundos
-    public float defaultShakeAmplitude = 1.2f; // Amplitud de la vibración predeterminada
-    public float defaultShakeFrequency = 2.0f; // Frecuencia de la vibración predeterminada
-    public float strongerShakeAmplitude = 2.0f; // Amplitud de la vibración más intensa
-    public float strongerShakeFrequency = 3.0f; // Frecuencia de la vibración más intensa
+    public float shakeDuration = 0.3f; // Duraciï¿½n de la vibraciï¿½n en segundos
+    public float defaultShakeAmplitude = 1.2f; // Amplitud de la vibraciï¿½n predeterminada
+    public float defaultShakeFrequency = 2.0f; // Frecuencia de la vibraciï¿½n predeterminada
+    public float strongerShakeAmplitude = 2.0f; // Amplitud de la vibraciï¿½n mï¿½s intensa
+    public float strongerShakeFrequency = 3.0f; // Frecuencia de la vibraciï¿½n mï¿½s intensa
 
     private List<CinemachineBasicMultiChannelPerlin> noises = new List<CinemachineBasicMultiChannelPerlin>();
 
     void Start()
     {
-        // Asegúrate de tener al menos una virtual camera asignada
+        // Asegï¿½rate de tener al menos una virtual camera asignada
         if (virtualCameras == null || virtualCameras.Count == 0)
         {
             Debug.LogError("No Virtual Cameras assigned in CameraShaker.");
             return;
         }
 
-        // Obtener los componentes de ruido de todas las cámaras
+        // Obtener los componentes de ruido de todas las cï¿½maras
         foreach (var camera in virtualCameras)
         {
             var noise = camera.GetCinemachineComponent<CinemachineBasicMultiChannelPerlin>();
@@ -34,41 +34,41 @@ public class CameraShaker : MonoBehaviour
         }
     }
 
-    // Función para iniciar la vibración de las cámaras
+    // Funciï¿½n para iniciar la vibraciï¿½n de las cï¿½maras
     public void ShakeCameras()
     {
         Shake(defaultShakeAmplitude, defaultShakeFrequency);
     }
 
-    // Función para iniciar una vibración más intensa de las cámaras
+    // Funciï¿½n para iniciar una vibraciï¿½n mï¿½s intensa de las cï¿½maras
     public void ShakeCamerasStronger()
     {
         Shake(strongerShakeAmplitude, strongerShakeFrequency);
     }
 
-    // Función para iniciar la vibración de las cámaras con una amplitud y frecuencia específicas
+    // Funciï¿½n para iniciar la vibraciï¿½n de las cï¿½maras con una amplitud y frecuencia especï¿½ficas
     private void Shake(float amplitude, float frequency)
     {
         foreach (var noise in noises)
         {
             if (noise != null)
             {
-                // Configurar el ruido para que dure la duración especificada y tenga la amplitud y frecuencia dadas
+                // Configurar el ruido para que dure la duraciï¿½n especificada y tenga la amplitud y frecuencia dadas
                 noise.m_AmplitudeGain = amplitude;
                 noise.m_FrequencyGain = frequency;
             }
         }
 
-        // Iniciar una corutina para detener la vibración después de la duración especificada
+        // Iniciar una corutina para detener la vibraciï¿½n despuï¿½s de la duraciï¿½n especificada
         StartCoroutine(StopShaking());
     }
 
-    // Corutina para detener la vibración después de la duración especificada
+    // Corutina para detener la vibraciï¿½n despuï¿½s de la duraciï¿½n especificada
     private IEnumerator StopShaking()
     {
         yield return new WaitForSeconds(shakeDuration);
 
-        // Detener la vibración
+        // Detener la vibraciï¿½n
         foreach (var noise in noises)
         {
             if (noise != null)
@@ -77,5 +77,10 @@ public class CameraShaker : MonoBehaviour
                 noise.m_FrequencyGain = 0f;
             }
         }
+    }
+
+    void OnEnable()
+    {
+        HpSystem.OnAnyDie += ShakeCameras;
     }
 }
