@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class Proyectil : MonoBehaviour
 {
+    public LayerMask capasImpacto;
     public int damage;
     public GameObject impactPrefab;
     public float velocidadBala;
@@ -28,26 +29,37 @@ public class Proyectil : MonoBehaviour
 
     private void Update()
     {
-        Vector2 direccion = (transform.position - posicionAnterior);
-        posicionAnterior = transform.position;
+        Vector2 posicionActual = transform.position;
+        Vector2 direccion = posicionActual - (Vector2)posicionAnterior;
 
-        hit = Physics2D.Raycast(transform.position, direccion.normalized, direccion.magnitude);
-
-        if(hit.collider != null)
+        if (direccion.sqrMagnitude > 0.0001f)
         {
-            if (hit.transform.GetComponent<Damagable>() != null)
-                hit.transform.GetComponent<Damagable>().TakeDamage(damage);
+            hit = Physics2D.Raycast(
+                posicionAnterior,
+                direccion.normalized,
+                direccion.magnitude,
+                capasImpacto
+            );
 
-            if (impactPrefab)
-                Instantiate(impactPrefab, hit.point, Quaternion.identity);
+            if (hit.collider != null)
+            {
+                Damagable objetivo = hit.transform.GetComponent<Damagable>();
 
-            sonidosGO.ReproducirSonido();
-            Destroy(gameObject);
+                if (objetivo != null)
+                    objetivo.TakeDamage(damage);
+
+                if (impactPrefab)
+                    Instantiate(impactPrefab, hit.point, Quaternion.identity);
+
+                if (sonidosGO != null)
+                    sonidosGO.ReproducirSonido();
+
+                Destroy(gameObject);
+                return;
+            }
         }
 
-        
-
-        //transform.Translate(transform.right * velocidadBala * Time.deltaTime, Space.World);
+        posicionAnterior = posicionActual;
     }
 
     private void FixedUpdate()

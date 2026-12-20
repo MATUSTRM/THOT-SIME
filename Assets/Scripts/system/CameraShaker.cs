@@ -35,7 +35,7 @@ public class CameraShaker : MonoBehaviour
     }
 
     // Funci�n para iniciar la vibraci�n de las c�maras
-    public void ShakeCameras()
+    public void ShakeCameras(HpSystem hp)
     {
         Shake(defaultShakeAmplitude, defaultShakeFrequency);
     }
@@ -82,5 +82,10 @@ public class CameraShaker : MonoBehaviour
     void OnEnable()
     {
         HpSystem.OnAnyDie += ShakeCameras;
+    }
+
+    void OnDisable()
+    {
+        HpSystem.OnAnyDie -= ShakeCameras;
     }
 }

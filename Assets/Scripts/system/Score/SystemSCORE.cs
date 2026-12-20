@@ -22,6 +22,9 @@ public class SystemSCORE : MonoBehaviour
     private float comboTimer = 0f;
     private bool isComboActive = false;
 
+
+    
+
     [Header("EVENTOS")]
     public UnityEvent onScoreChange;
     public UnityEvent double_Combo;
@@ -30,15 +33,13 @@ public class SystemSCORE : MonoBehaviour
     public UnityEvent quintu_Combo;
     public UnityEvent end_Combo;
 
-    internal Action<int> onAddPoint;
-
     // Sumar puntos y gestionar combo
-    public void AddPoints()
+    public event Action<string, HpSystem> OnComboMade;
+  
+    public void AddPoints(HpSystem enemy)
     {
-        // Añadir puntos base
         score += pointsPerEvent * comboMultiplier;
 
-        // Comprobar si se mantiene el combo
         if (comboTimer > 0)
         {
             comboMultiplier = Mathf.Min(
@@ -46,40 +47,38 @@ public class SystemSCORE : MonoBehaviour
                 maxComboMultiplier
             );
 
-            // Actualizar texto
             ActualizarComboText();
 
-            // Eventos dependiendo del combo
             if (comboMultiplier == 2)
             {
                 double_Combo.Invoke();
+                OnComboMade?.Invoke("DOUBLE COMBO", enemy);
             }
             else if (comboMultiplier == 3)
             {
                 Triple_Combo.Invoke();
+                OnComboMade?.Invoke("TRIPLE COMBO", enemy);
             }
             else if (comboMultiplier == 4)
             {
                 quadra_Combo.Invoke();
+                OnComboMade?.Invoke("HYPER COMBO", enemy);
             }
             else if (comboMultiplier == 5)
             {
                 quintu_Combo.Invoke();
+                OnComboMade?.Invoke("ULTRA COMBO", enemy);
             }
         }
         else
         {
-            // Reiniciar combo
             comboMultiplier = 1;
-
             ActualizarComboText();
         }
 
-        // Reiniciar temporizador
         comboTimer = comboTimeLimit;
         isComboActive = true;
 
-        // Evento de cambio de puntuación
         onScoreChange.Invoke();
     }
 
@@ -179,5 +178,14 @@ public class SystemSCORE : MonoBehaviour
     public void actualizar_puntaje_entextPRO(TextMeshProUGUI textmesh)
     {
         textmesh.text = score.ToString();
+    }
+
+    void OnEnable()
+    {
+        HpSystem.OnAnyDie += AddPoints;
+    }
+    void OnDisable()
+    {
+        HpSystem.OnAnyDie -= AddPoints;
     }
 }

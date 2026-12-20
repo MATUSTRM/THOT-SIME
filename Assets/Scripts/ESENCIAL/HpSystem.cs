@@ -9,7 +9,7 @@ public class HpSystem : MonoBehaviour, Damagable
     public event Action OnHit;
     public event Action OnDie;
 
-    public static event Action OnAnyDie;
+    public static event Action<HpSystem> OnAnyDie;
 
     public void TakeDamage(int damage)
     {
@@ -30,7 +30,7 @@ public class HpSystem : MonoBehaviour, Damagable
     private void Die()
     {
         OnDie?.Invoke();
-        OnAnyDie?.Invoke();
+        OnAnyDie?.Invoke(this);
 
         if (destruirAlMorir)
             Destroy(transform.parent.gameObject);

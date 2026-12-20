@@ -33,7 +33,8 @@ public class Disparar : MonoBehaviour
     Vector2 direccionAnalogo;
 
     Camera cam;
-
+    [Header("VIBRACION")]
+    public ShakeMando shakeMando;
     private void Awake()
     {
         cam = Camera.main;
@@ -109,6 +110,9 @@ public class Disparar : MonoBehaviour
         );
 
         SoundFXManager.instance.ReproducirSFX(sonidosDisparo);
+
+        if (shakeMando != null)
+            shakeMando.Vibrar();
 
         t = 0;
     }
