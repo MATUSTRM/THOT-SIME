@@ -1,12 +1,14 @@
+
+using System;
 using UnityEngine;
-using UnityEngine.Events;
 
 public class Bandera : MonoBehaviour
 {
-    public bool recolectada = false; // Indica si la bandera ha sido recolectada
+    public bool recolectada = false;
     Animator anim;
 
-    public UnityEvent OnRecolectar; // Evento que se dispara cuando la bandera es recolectada
+    // EVENTO
+    public event Action OnRecolectar;
 
     private void Awake()
     {
@@ -19,7 +21,8 @@ public class Bandera : MonoBehaviour
         {
             recolectada = true;
             anim.Play("checkpointPaso");
-            OnRecolectar.Invoke(); // Disparar el evento de recolección
+
+            OnRecolectar?.Invoke();
         }
     }
 }

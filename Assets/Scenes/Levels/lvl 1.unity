@@ -295,6 +295,11 @@ Transform:
   - {fileID: 182017159}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &11097619 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2637725894627597428, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
+  m_PrefabInstance: {fileID: 6086576367896761532}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &15707825
 GameObject:
   m_ObjectHideFlags: 0
@@ -836,11 +841,6 @@ PrefabInstance:
 --- !u!4 &36862809 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 36862808}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &36862810 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 36862808}
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &36862811 stripped
@@ -3197,6 +3197,7 @@ GameObject:
   m_Component:
   - component: {fileID: 100349700}
   - component: {fileID: 100349701}
+  - component: {fileID: 100349702}
   m_Layer: 0
   m_Name: Banderas controller 3
   m_TagString: Untagged
@@ -3236,64 +3237,25 @@ MonoBehaviour:
   - {fileID: 1608430966}
   - {fileID: 1674002225}
   - {fileID: 830550628}
-  puertaEntrada: {fileID: 2131818711}
-  puertaSalida: {fileID: 702550922}
   cantidadBanderasRequeridas: 4
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2131818712}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 702550923}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2131818712}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 702550923}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
+--- !u!114 &100349702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100349699}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 100349701}
+  puertaEntrada: {fileID: 2131818712}
+  puertaSalida: {fileID: 702550923}
 --- !u!1 &106277618
 GameObject:
   m_ObjectHideFlags: 0
@@ -10698,7 +10660,6 @@ GameObject:
   m_Component:
   - component: {fileID: 182017159}
   - component: {fileID: 182017162}
-  - component: {fileID: 182017161}
   - component: {fileID: 182017160}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z_11
@@ -10734,33 +10695,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &182017161
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 182017158}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1778716337}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &182017162
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -11137,40 +11071,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   banderas:
   - {fileID: 6086576367896761534}
-  puertaEntrada: {fileID: 897666067}
-  puertaSalida: {fileID: 897666067}
   cantidadBanderasRequeridas: 1
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 897666066}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 897666066}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!4 &200720804 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6103769235788165117, guid: ed9878ab6a588fe4cb7f4a0d2515cc59, type: 3}
@@ -12028,6 +11930,158 @@ MonoBehaviour:
   frecuencia: 0.1
   min: 1.2
   max: 1.6
+--- !u!1 &222803452
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 222803456}
+  - component: {fileID: 222803455}
+  - component: {fileID: 222803454}
+  - component: {fileID: 222803453}
+  m_Layer: 0
+  m_Name: ZoneDoorController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &222803453
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222803452}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf94d3a56a2fdba4c9f2d310b841be6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 0
+  abrirPuerta: 0
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 897666066}
+  puertaSalida: {fileID: 2131818712}
+--- !u!61 &222803454
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222803452}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!212 &222803455
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222803452}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!4 &222803456
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222803452}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 28.36, y: 1.2612, z: 0}
+  m_LocalScale: {x: 0.2436, y: 5.6854105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 297765076}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &226566420
 GameObject:
   m_ObjectHideFlags: 0
@@ -12383,6 +12437,7 @@ GameObject:
   m_Component:
   - component: {fileID: 230391221}
   - component: {fileID: 230391220}
+  - component: {fileID: 230391222}
   m_Layer: 0
   m_Name: Banderas controller 6
   m_TagString: Untagged
@@ -12408,64 +12463,8 @@ MonoBehaviour:
   - {fileID: 700429459}
   - {fileID: 345799561}
   - {fileID: 727695569}
-  puertaEntrada: {fileID: 884401338}
-  puertaSalida: {fileID: 477959729}
   cantidadBanderasRequeridas: 5
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 884401339}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 477959730}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 884401339}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 477959730}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!4 &230391221
 Transform:
   m_ObjectHideFlags: 0
@@ -12481,6 +12480,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 297765076}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &230391222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 230391219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 230391220}
+  puertaEntrada: {fileID: 884401339}
+  puertaSalida: {fileID: 477959730}
 --- !u!1001 &234454397
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14228,11 +14244,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 281584201}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &281584203 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 281584201}
-  m_PrefabAsset: {fileID: 0}
 --- !u!95 &281584204 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 1493772082275267571, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
@@ -15038,14 +15049,23 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 198140312}
+  - {fileID: 222803456}
   - {fileID: 2033123450}
+  - {fileID: 478203851}
   - {fileID: 100349700}
+  - {fileID: 938813785}
   - {fileID: 397613410}
+  - {fileID: 892584755}
   - {fileID: 329402101}
+  - {fileID: 884027387}
   - {fileID: 230391221}
+  - {fileID: 1702388254}
   - {fileID: 691814163}
+  - {fileID: 1269765814}
   - {fileID: 2044557968}
+  - {fileID: 410834052}
   - {fileID: 1448775105}
+  - {fileID: 1744761068}
   - {fileID: 1178896703}
   - {fileID: 1256266265}
   - {fileID: 1778716336}
@@ -16082,6 +16102,7 @@ GameObject:
   m_Component:
   - component: {fileID: 329402101}
   - component: {fileID: 329402100}
+  - component: {fileID: 329402102}
   m_Layer: 0
   m_Name: Banderas controller 5
   m_TagString: Untagged
@@ -16103,64 +16124,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   banderas:
   - {fileID: 1582804273}
-  puertaEntrada: {fileID: 1770399968}
-  puertaSalida: {fileID: 884401338}
   cantidadBanderasRequeridas: 1
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1770399969}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 884401339}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1770399969}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 884401339}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!4 &329402101
 Transform:
   m_ObjectHideFlags: 0
@@ -16176,6 +16141,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 297765076}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &329402102
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 329402099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 329402100}
+  puertaEntrada: {fileID: 1770399969}
+  puertaSalida: {fileID: 884401339}
 --- !u!1 &332450604
 GameObject:
   m_ObjectHideFlags: 0
@@ -23184,6 +23166,7 @@ GameObject:
   m_Component:
   - component: {fileID: 397613410}
   - component: {fileID: 397613409}
+  - component: {fileID: 397613411}
   m_Layer: 0
   m_Name: Banderas controller 4
   m_TagString: Untagged
@@ -23207,64 +23190,8 @@ MonoBehaviour:
   - {fileID: 1794236223}
   - {fileID: 1411823094}
   - {fileID: 1290663992}
-  puertaEntrada: {fileID: 702550922}
-  puertaSalida: {fileID: 1770399968}
   cantidadBanderasRequeridas: 3
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 702550923}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1770399969}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 702550923}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1770399969}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!4 &397613410
 Transform:
   m_ObjectHideFlags: 0
@@ -23280,6 +23207,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 297765076}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &397613411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 397613408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 397613409}
+  puertaEntrada: {fileID: 702550923}
+  puertaSalida: {fileID: 1770399969}
 --- !u!1 &397660443
 GameObject:
   m_ObjectHideFlags: 0
@@ -23915,6 +23859,158 @@ Transform:
   - {fileID: 2112061755}
   m_Father: {fileID: 1661498830}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &410834051
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 410834052}
+  - component: {fileID: 410834055}
+  - component: {fileID: 410834054}
+  - component: {fileID: 410834053}
+  m_Layer: 0
+  m_Name: ZoneDoorController (BREAK)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &410834052
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 410834051}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 69.6, y: 1.2612, z: 0}
+  m_LocalScale: {x: 0.2436, y: 5.6854105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 297765076}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &410834053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 410834051}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf94d3a56a2fdba4c9f2d310b841be6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 0
+  abrirPuerta: 0
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 281584204}
+  puertaSalida: {fileID: 1399868203}
+--- !u!61 &410834054
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 410834051}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!212 &410834055
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 410834051}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &413100735
 GameObject:
   m_ObjectHideFlags: 0
@@ -26755,16 +26851,163 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 477959727}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &477959729 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 477959727}
-  m_PrefabAsset: {fileID: 0}
 --- !u!95 &477959730 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 1493772082275267571, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 477959727}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &478203850
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 478203851}
+  - component: {fileID: 478203854}
+  - component: {fileID: 478203853}
+  - component: {fileID: 478203852}
+  m_Layer: 0
+  m_Name: ZoneDoorController (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &478203851
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 478203850}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 69.6, y: 1.2612, z: 0}
+  m_LocalScale: {x: 0.2436, y: 5.6854105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 297765076}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &478203852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 478203850}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf94d3a56a2fdba4c9f2d310b841be6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 0
+  abrirPuerta: 0
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 897666066}
+  puertaSalida: {fileID: 2131818712}
+--- !u!61 &478203853
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 478203850}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!212 &478203854
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 478203850}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &479085965
 GameObject:
   m_ObjectHideFlags: 0
@@ -33812,11 +34055,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 649384568}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &649384570 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 649384568}
-  m_PrefabAsset: {fileID: 0}
 --- !u!95 &649384571 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 1493772082275267571, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
@@ -33866,7 +34104,6 @@ GameObject:
   m_Component:
   - component: {fileID: 661905409}
   - component: {fileID: 661905412}
-  - component: {fileID: 661905411}
   - component: {fileID: 661905410}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z7
@@ -33902,33 +34139,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &661905411
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 661905408}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 691814164}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &661905412
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -34764,6 +34974,7 @@ GameObject:
   m_Component:
   - component: {fileID: 691814163}
   - component: {fileID: 691814164}
+  - component: {fileID: 691814165}
   m_Layer: 0
   m_Name: Banderas controller 7
   m_TagString: Untagged
@@ -34803,64 +35014,25 @@ MonoBehaviour:
   - {fileID: 826259824}
   - {fileID: 2070139652}
   - {fileID: 1870906178}
-  puertaEntrada: {fileID: 477959729}
-  puertaSalida: {fileID: 281584203}
   cantidadBanderasRequeridas: 4
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 477959730}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 281584204}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 477959730}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 281584204}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
+--- !u!114 &691814165
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 691814162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 691814164}
+  puertaEntrada: {fileID: 477959730}
+  puertaSalida: {fileID: 281584204}
 --- !u!1 &694346919
 GameObject:
   m_ObjectHideFlags: 0
@@ -35433,11 +35605,6 @@ PrefabInstance:
 --- !u!4 &702550921 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 702550920}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &702550922 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 702550920}
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &702550923 stripped
@@ -41357,7 +41524,6 @@ GameObject:
   m_Component:
   - component: {fileID: 726697023}
   - component: {fileID: 726697026}
-  - component: {fileID: 726697025}
   - component: {fileID: 726697024}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z4
@@ -41393,33 +41559,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &726697025
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 726697022}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 397613409}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &726697026
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -48022,7 +48161,6 @@ GameObject:
   m_Component:
   - component: {fileID: 883162805}
   - component: {fileID: 883162808}
-  - component: {fileID: 883162807}
   - component: {fileID: 883162806}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z_9
@@ -48058,33 +48196,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &883162807
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 883162804}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1178896704}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &883162808
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -48131,6 +48242,158 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 3.6599998}
   m_EdgeRadius: 0
+--- !u!1 &884027386
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 884027387}
+  - component: {fileID: 884027390}
+  - component: {fileID: 884027389}
+  - component: {fileID: 884027388}
+  m_Layer: 0
+  m_Name: ZoneDoorController (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &884027387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 884027386}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 69.6, y: 1.2612, z: 0}
+  m_LocalScale: {x: 0.2436, y: 5.6854105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 297765076}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &884027388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 884027386}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf94d3a56a2fdba4c9f2d310b841be6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 0
+  abrirPuerta: 0
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 1770399969}
+  puertaSalida: {fileID: 884401339}
+--- !u!61 &884027389
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 884027386}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!212 &884027390
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 884027386}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1001 &884401336
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -48203,11 +48466,6 @@ PrefabInstance:
 --- !u!4 &884401337 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 884401336}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &884401338 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 884401336}
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &884401339 stripped
@@ -48917,6 +49175,158 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &892584754
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 892584755}
+  - component: {fileID: 892584758}
+  - component: {fileID: 892584757}
+  - component: {fileID: 892584756}
+  m_Layer: 0
+  m_Name: ZoneDoorController (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &892584755
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 892584754}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 69.6, y: 1.2612, z: 0}
+  m_LocalScale: {x: 0.2436, y: 5.6854105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 297765076}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &892584756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 892584754}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf94d3a56a2fdba4c9f2d310b841be6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 0
+  abrirPuerta: 0
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 702550923}
+  puertaSalida: {fileID: 1770399969}
+--- !u!61 &892584757
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 892584754}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!212 &892584758
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 892584754}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1001 &896174680
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -49419,11 +49829,6 @@ Animator:
   m_CorrespondingSourceObject: {fileID: 1493772082275267571, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 897666064}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &897666067 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 897666064}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &898240476 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
@@ -49805,6 +50210,158 @@ Transform:
   m_Children: []
   m_Father: {fileID: 950432405}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &938813784
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 938813785}
+  - component: {fileID: 938813788}
+  - component: {fileID: 938813787}
+  - component: {fileID: 938813786}
+  m_Layer: 0
+  m_Name: ZoneDoorController (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &938813785
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938813784}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 69.6, y: 1.2612, z: 0}
+  m_LocalScale: {x: 0.2436, y: 5.6854105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 297765076}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &938813786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938813784}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf94d3a56a2fdba4c9f2d310b841be6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 0
+  abrirPuerta: 0
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 2131818712}
+  puertaSalida: {fileID: 702550923}
+--- !u!61 &938813787
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938813784}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!212 &938813788
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 938813784}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &940057535
 GameObject:
   m_ObjectHideFlags: 0
@@ -55444,6 +56001,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1178896703}
   - component: {fileID: 1178896704}
+  - component: {fileID: 1178896705}
   m_Layer: 0
   m_Name: Banderas controller 9
   m_TagString: Untagged
@@ -55484,64 +56042,25 @@ MonoBehaviour:
   - {fileID: 1597466686}
   - {fileID: 898240476}
   - {fileID: 1237844409}
-  puertaEntrada: {fileID: 36862810}
-  puertaSalida: {fileID: 1939668511}
   cantidadBanderasRequeridas: 5
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 36862811}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1939668512}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 36862811}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1939668512}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
+--- !u!114 &1178896705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1178896702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 1178896704}
+  puertaEntrada: {fileID: 36862811}
+  puertaSalida: {fileID: 1939668512}
 --- !u!1 &1181505798
 GameObject:
   m_ObjectHideFlags: 0
@@ -57119,7 +57638,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1199247488}
   - component: {fileID: 1199247491}
-  - component: {fileID: 1199247490}
   - component: {fileID: 1199247489}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z_BREAK
@@ -57155,33 +57673,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &1199247490
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1199247487}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2044557969}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &1199247491
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -58816,7 +59307,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1250824565}
   - component: {fileID: 1250824568}
-  - component: {fileID: 1250824567}
   - component: {fileID: 1250824566}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z3
@@ -58852,33 +59342,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &1250824567
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1250824564}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 100349701}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &1250824568
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -59069,6 +59532,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1256266265}
   - component: {fileID: 1256266266}
+  - component: {fileID: 1256266267}
   m_Layer: 0
   m_Name: Banderas controller 10
   m_TagString: Untagged
@@ -59106,64 +59570,25 @@ MonoBehaviour:
   banderas:
   - {fileID: 740729284}
   - {fileID: 1484295074}
-  puertaEntrada: {fileID: 1939668511}
-  puertaSalida: {fileID: 1502949064}
   cantidadBanderasRequeridas: 2
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1939668512}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1502949065}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1939668512}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1502949065}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
+--- !u!114 &1256266267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1256266264}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 1256266266}
+  puertaEntrada: {fileID: 1939668512}
+  puertaSalida: {fileID: 1502949065}
 --- !u!1 &1257617003
 GameObject:
   m_ObjectHideFlags: 0
@@ -59206,6 +59631,158 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 43eb0e67fcf2de4469e1c70942cf06d4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1269765813
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1269765814}
+  - component: {fileID: 1269765817}
+  - component: {fileID: 1269765816}
+  - component: {fileID: 1269765815}
+  m_Layer: 0
+  m_Name: ZoneDoorController (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1269765814
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1269765813}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 69.6, y: 1.2612, z: 0}
+  m_LocalScale: {x: 0.2436, y: 5.6854105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 297765076}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1269765815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1269765813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf94d3a56a2fdba4c9f2d310b841be6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 0
+  abrirPuerta: 0
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 477959730}
+  puertaSalida: {fileID: 281584204}
+--- !u!61 &1269765816
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1269765813}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!212 &1269765817
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1269765813}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!95 &1286426494 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 3478188913497406162, guid: 893a186aaad790e4b8cd2c548a7e1bd6, type: 3}
@@ -68003,11 +68580,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 1399868200}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1399868202 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 1399868200}
-  m_PrefabAsset: {fileID: 0}
 --- !u!95 &1399868203 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 1493772082275267571, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
@@ -69030,6 +69602,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1448775105}
   - component: {fileID: 1448775104}
+  - component: {fileID: 1448775106}
   m_Layer: 0
   m_Name: Banderas controller 8
   m_TagString: Untagged
@@ -69055,64 +69628,8 @@ MonoBehaviour:
   - {fileID: 1901702000}
   - {fileID: 384410332}
   - {fileID: 1979374675}
-  puertaEntrada: {fileID: 1399868202}
-  puertaSalida: {fileID: 36862810}
   cantidadBanderasRequeridas: 5
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1399868203}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 36862811}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1399868203}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 36862811}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!4 &1448775105
 Transform:
   m_ObjectHideFlags: 0
@@ -69128,6 +69645,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 297765076}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1448775106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1448775103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 1448775104}
+  puertaEntrada: {fileID: 1399868203}
+  puertaSalida: {fileID: 36862811}
 --- !u!1 &1450206869
 GameObject:
   m_ObjectHideFlags: 0
@@ -71572,11 +72106,6 @@ PrefabInstance:
 --- !u!4 &1502949063 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 1502949062}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1502949064 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 1502949062}
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &1502949065 stripped
@@ -76208,45 +76737,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1933621790}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 420169298}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 260523721}
-        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
-        m_MethodName: PlayOneShot
-        m_Mode: 2
-        m_Arguments:
-          m_ObjectArgument: {fileID: 8300000, guid: f419cb0a983c0704897123dfd55a4cd3, type: 3}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.AudioClip, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
 --- !u!1001 &1608430964
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -77189,21 +77679,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
 --- !u!1001 &1650108094
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -78189,6 +78664,10 @@ PrefabInstance:
       value: Audio_Controller
       objectReference: {fileID: 0}
     - target: {fileID: 7264463511844854003, guid: 35ee878cba17ac348b201816fe3aa281, type: 3}
+      propertyPath: audioMixer
+      value: 
+      objectReference: {fileID: 24100000, guid: dbdac066008c7aa4982bfa3884dacb57, type: 2}
+    - target: {fileID: 7264463511844854003, guid: 35ee878cba17ac348b201816fe3aa281, type: 3}
       propertyPath: audioControls.Array.data[0].audioSource
       value: 
       objectReference: {fileID: 418778404}
@@ -78212,6 +78691,18 @@ PrefabInstance:
       propertyPath: audioControls.Array.data[2].volumeSlider
       value: 
       objectReference: {fileID: 4901773915616639169}
+    - target: {fileID: 7264463511844854003, guid: 35ee878cba17ac348b201816fe3aa281, type: 3}
+      propertyPath: audioControls.Array.data[0].exposedParameter
+      value: MusicVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 7264463511844854003, guid: 35ee878cba17ac348b201816fe3aa281, type: 3}
+      propertyPath: audioControls.Array.data[1].exposedParameter
+      value: SFXVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 7264463511844854003, guid: 35ee878cba17ac348b201816fe3aa281, type: 3}
+      propertyPath: audioControls.Array.data[2].exposedParameter
+      value: AnouncerVolume
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -79867,6 +80358,158 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!1 &1702388253
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1702388254}
+  - component: {fileID: 1702388257}
+  - component: {fileID: 1702388256}
+  - component: {fileID: 1702388255}
+  m_Layer: 0
+  m_Name: ZoneDoorController (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1702388254
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1702388253}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 69.6, y: 1.2612, z: 0}
+  m_LocalScale: {x: 0.2436, y: 5.6854105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 297765076}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1702388255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1702388253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf94d3a56a2fdba4c9f2d310b841be6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 0
+  abrirPuerta: 0
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 884401339}
+  puertaSalida: {fileID: 477959730}
+--- !u!61 &1702388256
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1702388253}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!212 &1702388257
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1702388253}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
 --- !u!1 &1705709932
 GameObject:
   m_ObjectHideFlags: 0
@@ -80278,7 +80921,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1720420728}
   - component: {fileID: 1720420731}
-  - component: {fileID: 1720420730}
   - component: {fileID: 1720420729}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z_8
@@ -80314,33 +80956,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &1720420730
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1720420727}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1448775104}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &1720420731
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -80627,6 +81242,158 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 0.34509805, g: 0.34901962, b: 0.33333334, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!1 &1744761067
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1744761068}
+  - component: {fileID: 1744761071}
+  - component: {fileID: 1744761070}
+  - component: {fileID: 1744761069}
+  m_Layer: 0
+  m_Name: ZoneDoorController (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1744761068
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744761067}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 69.6, y: 1.2612, z: 0}
+  m_LocalScale: {x: 0.2436, y: 5.6854105, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 297765076}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1744761069
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744761067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf94d3a56a2fdba4c9f2d310b841be6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 0
+  abrirPuerta: 0
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 281584204}
+  puertaSalida: {fileID: 36862811}
+--- !u!61 &1744761070
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744761067}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!212 &1744761071
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1744761067}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -81242,11 +82009,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 1770399966}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1770399968 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 1770399966}
-  m_PrefabAsset: {fileID: 0}
 --- !u!95 &1770399969 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 1493772082275267571, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
@@ -81429,6 +82191,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1778716336}
   - component: {fileID: 1778716337}
+  - component: {fileID: 1778716338}
   m_Layer: 0
   m_Name: Banderas controller 11
   m_TagString: Untagged
@@ -81469,64 +82232,25 @@ MonoBehaviour:
   - {fileID: 157414423}
   - {fileID: 1304720074}
   - {fileID: 1891357108}
-  puertaEntrada: {fileID: 1502949064}
-  puertaSalida: {fileID: 649384570}
   cantidadBanderasRequeridas: 5
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1502949065}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 649384571}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1502949065}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 649384571}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
+--- !u!114 &1778716338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1778716335}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 1778716337}
+  puertaEntrada: {fileID: 1502949065}
+  puertaSalida: {fileID: 649384571}
 --- !u!1 &1787732111
 GameObject:
   m_ObjectHideFlags: 0
@@ -81671,7 +82395,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1791851720}
   - component: {fileID: 1791851723}
-  - component: {fileID: 1791851722}
   - component: {fileID: 1791851721}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z5
@@ -81708,69 +82431,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &1791851722
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1791851719}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 329402100}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 445535058705723053}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Bumb animation
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 252255724}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Bumb animation
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 1791851723}
-        m_TargetAssemblyTypeName: UnityEngine.Behaviour, UnityEngine
-        m_MethodName: set_enabled
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Bumb animation
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &1791851723
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -89905,57 +90565,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1928006627}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: open_close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 2026853718}
-        m_TargetAssemblyTypeName: ControlesPlayer, Assembly-CSharp
-        m_MethodName: Detener
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: open_close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 2026853718}
-        m_TargetAssemblyTypeName: ControlesPlayer, Assembly-CSharp
-        m_MethodName: desactivar_mover
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: open_close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1922451366}
-        m_TargetAssemblyTypeName: Timer, Assembly-CSharp
-        m_MethodName: PauseTimer
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: open_close
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &1928006629
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -91057,11 +91666,6 @@ PrefabInstance:
 --- !u!4 &1939668510 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 1939668509}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1939668511 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 1939668509}
   m_PrefabAsset: {fileID: 0}
 --- !u!95 &1939668512 stripped
@@ -94894,7 +95498,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2027917111}
   - component: {fileID: 2027917114}
-  - component: {fileID: 2027917113}
   - component: {fileID: 2027917112}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z_10
@@ -94930,33 +95533,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &2027917113
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2027917110}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1256266266}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &2027917114
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -95044,6 +95620,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2033123450}
   - component: {fileID: 2033123451}
+  - component: {fileID: 2033123452}
   m_Layer: 0
   m_Name: Banderas controller 2
   m_TagString: Untagged
@@ -95082,64 +95659,25 @@ MonoBehaviour:
   - {fileID: 1522860418}
   - {fileID: 1799125166}
   - {fileID: 1827125864}
-  puertaEntrada: {fileID: 897666067}
-  puertaSalida: {fileID: 2131818711}
   cantidadBanderasRequeridas: 3
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 897666066}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 2131818712}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 897666066}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 2131818712}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
+--- !u!114 &2033123452
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2033123449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 2033123451}
+  puertaEntrada: {fileID: 897666066}
+  puertaSalida: {fileID: 2131818712}
 --- !u!1 &2033244379
 GameObject:
   m_ObjectHideFlags: 0
@@ -95228,6 +95766,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2044557968}
   - component: {fileID: 2044557969}
+  - component: {fileID: 2044557970}
   m_Layer: 0
   m_Name: Banderas controller BREAK
   m_TagString: Untagged
@@ -95268,64 +95807,25 @@ MonoBehaviour:
   - {fileID: 1420027650}
   - {fileID: 1037872281}
   - {fileID: 1623072085}
-  puertaEntrada: {fileID: 281584203}
-  puertaSalida: {fileID: 1399868202}
   cantidadBanderasRequeridas: 5
   banderasRecolectadas: 0
-  Al_activar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 281584204}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1399868203}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Close
-          m_BoolArgument: 0
-        m_CallState: 2
-  Al_desactivar_puerta:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 281584204}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1399868203}
-        m_TargetAssemblyTypeName: UnityEngine.Animator, UnityEngine
-        m_MethodName: Play
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Open
-          m_BoolArgument: 0
-        m_CallState: 2
+--- !u!114 &2044557970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2044557967}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5510eb03160560946aee9f986911046a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tipoPuerta: 1
+  abrirPuerta: 1
+  systemZone: {fileID: 2044557969}
+  puertaEntrada: {fileID: 281584204}
+  puertaSalida: {fileID: 1399868203}
 --- !u!1001 &2046581388
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -100897,7 +101397,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2062801682}
   - component: {fileID: 2062801685}
-  - component: {fileID: 2062801684}
   - component: {fileID: 2062801683}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z6
@@ -100933,33 +101432,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ddde82903d73dab4caed111f93d604b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &2062801684
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2062801681}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 230391220}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &2062801685
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -101510,7 +101982,6 @@ GameObject:
   m_Component:
   - component: {fileID: 2082944475}
   - component: {fileID: 2082944474}
-  - component: {fileID: 2082944476}
   - component: {fileID: 2082944477}
   m_Layer: 0
   m_Name: CIERRE PUERTAS Z2
@@ -101580,69 +102051,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3073463}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2082944476
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2082944472}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 16543b95b285b8445825eb52f5c7a985, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  eventoColisionPlayer:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 2033123451}
-        m_TargetAssemblyTypeName: SystemZone, Assembly-CSharp
-        m_MethodName: puertas
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1922451366}
-        m_TargetAssemblyTypeName: Timer, Assembly-CSharp
-        m_MethodName: StartTimer
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 260523721}
-        m_TargetAssemblyTypeName: UnityEngine.AudioSource, UnityEngine
-        m_MethodName: PlayOneShot
-        m_Mode: 2
-        m_Arguments:
-          m_ObjectArgument: {fileID: 8300000, guid: 24821aa63b08fc344af2698e95f67677, type: 3}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.AudioClip, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 2082944474}
-        m_TargetAssemblyTypeName: UnityEngine.Behaviour, UnityEngine
-        m_MethodName: set_enabled
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!114 &2082944477
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -103255,11 +103663,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2548458773481340014, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
   m_PrefabInstance: {fileID: 2131818709}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &2131818711 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2509323174850970701, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
-  m_PrefabInstance: {fileID: 2131818709}
-  m_PrefabAsset: {fileID: 0}
 --- !u!95 &2131818712 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 1493772082275267571, guid: c4ccc85290518c746bb4bacbdb45efe9, type: 3}
@@ -103935,11 +104338,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!95 &445535058705723053 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 8803533794718127072, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
-  m_PrefabInstance: {fileID: 4785917603281290749}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1304814605454999723
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -104287,6 +104685,30 @@ PrefabInstance:
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 260523721}
+    - target: {fileID: 346783350221655278, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 346783350221655278, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 346783350221655278, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 346783350221655278, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 346783350221655278, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 346783350221655278, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -171.07501
+      objectReference: {fileID: 0}
     - target: {fileID: 453430005960078325, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -104295,9 +104717,53 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2026853718}
+    - target: {fileID: 481592242998315849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 481592242998315849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 481592242998315849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 481592242998315849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 652979207829370572, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: m_Name
       value: CANVAS GAMEPLAY
+      objectReference: {fileID: 0}
+    - target: {fileID: 678377706732713301, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 678377706732713301, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 678377706732713301, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 678377706732713301, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 678377706732713301, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 678377706732713301, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 34.214996
+      objectReference: {fileID: 0}
+    - target: {fileID: 1086331115209993139, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1258441729991009531, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: Esta_pausado.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -104315,9 +104781,29 @@ PrefabInstance:
       propertyPath: Esta_reanudado.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2026853718}
-    - target: {fileID: 1637485350706061989, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
-      propertyPath: audioSource
-      value: 
+    - target: {fileID: 1419947576809845849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419947576809845849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419947576809845849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419947576809845849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419947576809845849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1419947576809845849, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 102.64499
       objectReference: {fileID: 0}
     - target: {fileID: 1753372333831008272, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -104327,6 +104813,30 @@ PrefabInstance:
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 450009157}
+    - target: {fileID: 1929608623309047559, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1929608623309047559, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1929608623309047559, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 1929608623309047559, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 1929608623309047559, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1929608623309047559, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 102.64499
+      objectReference: {fileID: 0}
     - target: {fileID: 1973363210097922758, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -104375,6 +104885,118 @@ PrefabInstance:
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 450009157}
+    - target: {fileID: 4715676532629701780, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4715676532629701780, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4715676532629701780, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 4715676532629701780, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 4715676532629701780, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4715676532629701780, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -102.645004
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976795420185563306, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976795420185563306, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976795420185563306, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976795420185563306, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976795420185563306, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4976795420185563306, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -34.215004
+      objectReference: {fileID: 0}
+    - target: {fileID: 5390370125557777938, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5390370125557777938, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5390370125557777938, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5390370125557777938, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5892398388455837257, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5892398388455837257, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5892398388455837257, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 5892398388455837257, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 5892398388455837257, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5892398388455837257, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004505518218267907, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004505518218267907, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004505518218267907, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004505518218267907, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004505518218267907, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6004505518218267907, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -102.645004
+      objectReference: {fileID: 0}
     - target: {fileID: 6095723173739977643, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -104383,6 +105005,30 @@ PrefabInstance:
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 450009157}
+    - target: {fileID: 6135921261783284797, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6135921261783284797, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6135921261783284797, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 6135921261783284797, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 6135921261783284797, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6135921261783284797, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -34.215004
+      objectReference: {fileID: 0}
     - target: {fileID: 6154308709844826455, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -104483,6 +105129,54 @@ PrefabInstance:
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 418778404}
+    - target: {fileID: 6675753341890822818, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675753341890822818, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675753341890822818, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675753341890822818, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675753341890822818, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6675753341890822818, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 7119265439519014034, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7119265439519014034, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7119265439519014034, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 7119265439519014034, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 7119265439519014034, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7119265439519014034, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -171.07501
+      objectReference: {fileID: 0}
     - target: {fileID: 7133861938668866517, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -104491,6 +105185,54 @@ PrefabInstance:
       propertyPath: m_Delegates.Array.data[0].callback.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 450009157}
+    - target: {fileID: 7426939696269362982, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7426939696269362982, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7426939696269362982, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 7426939696269362982, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 7426939696269362982, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7426939696269362982, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 171.075
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657029903685099304, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657029903685099304, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657029903685099304, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657029903685099304, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657029903685099304, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657029903685099304, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 171.075
+      objectReference: {fileID: 0}
     - target: {fileID: 8013784119770496502, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -104583,6 +105325,30 @@ PrefabInstance:
       propertyPath: m_Delegates.Array.data[2].callback.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 450009157}
+    - target: {fileID: 8748230633734583156, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8748230633734583156, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8748230633734583156, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 382
+      objectReference: {fileID: 0}
+    - target: {fileID: 8748230633734583156, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 8748230633734583156, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8748230633734583156, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 34.214996
+      objectReference: {fileID: 0}
     - target: {fileID: 8788541058900258770, guid: 0a785150fe5401745b63785f9472f80a, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -104794,7 +105560,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.size
-      value: 5
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
@@ -104802,11 +105572,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
-      value: 2
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
-      value: 1
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[4].m_Mode
@@ -104815,19 +105585,19 @@ PrefabInstance:
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 198140311}
+      objectReference: {fileID: 260523721}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 640609523}
+      objectReference: {fileID: 260523721}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
-      objectReference: {fileID: 260523721}
+      objectReference: {fileID: 6086576367896761535}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
-      objectReference: {fileID: 260523721}
+      objectReference: {fileID: 6086576367896761535}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[4].m_Target
       value: 
@@ -104849,44 +105619,64 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
-      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: AddPointsForFlag
-      objectReference: {fileID: 0}
-    - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
-      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: set_clip
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
-      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: Play
+      objectReference: {fileID: 0}
+    - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: set_enabled
+      objectReference: {fileID: 0}
+    - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
+      value: set_enabled
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[4].m_MethodName
       value: set_enabled
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UnityEngine.AudioSource, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: SystemSCORE, Assembly-CSharp
+      value: UnityEngine.AudioSource, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
-      value: UnityEngine.AudioSource, UnityEngine
+      value: UnityEngine.Behaviour, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
-      value: UnityEngine.AudioSource, UnityEngine
+      value: UnityEngine.Behaviour, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[4].m_TargetAssemblyTypeName
       value: UnityEngine.Behaviour, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
-      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgument
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
       value: 
       objectReference: {fileID: 8300000, guid: 8643763127e7a97428f9abe47f6c53da, type: 3}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgument
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgument
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
+      propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.AudioClip, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -104894,7 +105684,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.AudioClip, UnityEngine
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -104904,10 +105694,14 @@ PrefabInstance:
       propertyPath: OnRecolectar.m_PersistentCalls.m_Calls.Array.data[4].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3571198179715213530, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2637725894627597428, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6086576367896761538}
   m_SourcePrefab: {fileID: 100100000, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
 --- !u!4 &6086576367896761533 stripped
 Transform:
@@ -104919,7 +105713,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7178633335446481853, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
   m_PrefabInstance: {fileID: 6086576367896761532}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 11097619}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe36495042c20364f8c337424aab748b, type: 3}
@@ -104930,6 +105724,20 @@ BoxCollider2D:
   m_CorrespondingSourceObject: {fileID: 3248875211396340216, guid: 91c5cdb302d9da04b9d8a745082e001e, type: 3}
   m_PrefabInstance: {fileID: 6086576367896761532}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6086576367896761538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 11097619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96f91ff6e5b0f304ca7570df9be5821f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  systemZone: {fileID: 198140313}
+  animator: {fileID: 897666066}
 --- !u!114 &6189064676429326182 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2370797733564419034, guid: 0a785150fe5401745b63785f9472f80a, type: 3}

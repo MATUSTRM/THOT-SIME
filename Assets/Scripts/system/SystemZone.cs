@@ -1,61 +1,54 @@
-using System.Collections;
-using System.Collections.Generic;
+using System;
 using UnityEngine;
-using UnityEngine.Events;
 
 public class SystemZone : MonoBehaviour
 {
     public Bandera[] banderas;
-    public GameObject puertaEntrada;
-    public GameObject puertaSalida;
-    public int cantidadBanderasRequeridas = 3; // Cantidad de banderas que el jugador debe recolectar
+
+    public int cantidadBanderasRequeridas = 3;
+
     [SerializeField] private int banderasRecolectadas = 0;
-    public UnityEvent Al_activar_puerta;
-    public UnityEvent Al_desactivar_puerta;
-    void Awake()
+
+    // EVENTOS
+    public event Action AlConseguirTodasLasBanderas;
+
+    private void OnEnable()
     {
-        //ActualizarEstadoPuertas();
-        // Suscribirse al evento de recolección de cada bandera
-        foreach (var bandera in banderas)
+        foreach (Bandera bandera in banderas)
         {
-            bandera.OnRecolectar.AddListener(RecolectarBandera);
+            bandera.OnRecolectar += RecolectarBandera;
         }
     }
 
-    void ActualizarEstadoPuertas()
+    private void OnDisable()
     {
-        bool puertasCerradas = banderasRecolectadas < cantidadBanderasRequeridas;
-        //puertaEntrada.SetActive(puertasCerradas);
-        //puertaSalida.SetActive(puertasCerradas);
-
-        // Invocar el evento correspondiente según el estado de las puertas
-        if (puertasCerradas)
+        foreach (Bandera bandera in banderas)
         {
-            Al_activar_puerta.Invoke();
-        }
-        else
-        {
-            Al_desactivar_puerta.Invoke();
+            bandera.OnRecolectar -= RecolectarBandera;
         }
     }
 
-    public void RecolectarBandera()
+    private void RecolectarBandera()
     {
         banderasRecolectadas++;
-        ActualizarEstadoPuertas();
+        ActualizarEstadoBanderas();
+    }
+
+    private void ActualizarEstadoBanderas()
+    {
+        if (banderasRecolectadas >= cantidadBanderasRequeridas)
+        {
+            AlConseguirTodasLasBanderas?.Invoke();
+        }
     }
 
     public void ResetearBanderas()
     {
-        foreach (var bandera in banderas)
+        foreach (Bandera bandera in banderas)
         {
             bandera.recolectada = false;
         }
+
         banderasRecolectadas = 0;
-        ActualizarEstadoPuertas();
-    }
-    public void puertas()
-    {
-        ActualizarEstadoPuertas();
     }
 }

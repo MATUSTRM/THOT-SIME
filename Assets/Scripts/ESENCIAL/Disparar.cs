@@ -1,4 +1,5 @@
 
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -16,7 +17,10 @@ public class Disparar : MonoBehaviour
     public Transform pivoteArma;
     public float tiempoCadencia;
     public float fuerzaCadencia;
-    
+    //EVENTOS
+
+    public static event Action AlDisparar;
+
     [Header("APUNTADO")]
     public bool seguirMouse = true;
     public bool seguirAnalogo = true;
@@ -110,7 +114,7 @@ public class Disparar : MonoBehaviour
         );
 
         SoundFXManager.instance.ReproducirSFX(sonidosDisparo);
-
+        AlDisparar?.Invoke();
         if (shakeMando != null)
             shakeMando.Vibrar();
 

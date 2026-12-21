@@ -13,11 +13,13 @@ public class patrullar : MonoBehaviour
     public UnityEvent Detect_enemy;
     [Header("PARAMETROS")]
     public float velocidadInicial = 2f; // Velocidad inicial de movimiento del enemigo
-    public float velocidadAumentada = 4f; // Velocidad cuando el jugador está dentro del collider trigger
+    public float velocidadAumentada = 4f; // Velocidad cuando el jugador estï¿½ dentro del collider trigger
     public float Time_wait;
-
-    private int indiceActual = 0; // Índice del punto de ruta actual
-    private Vector3 direccionAnterior = Vector3.zero; // Dirección de movimiento anterior
+    [Header("ANIMATOR")]
+    [SerializeField] private Animator animator;
+    [SerializeField] private string parametroPersecucion = "IsChasing";
+    private int indiceActual = 0; // ï¿½ndice del punto de ruta actual
+    private Vector3 direccionAnterior = Vector3.zero; // Direcciï¿½n de movimiento anterior
 
     [SerializeField]private bool aumentarVelocidad = false; // Indica si se debe aumentar la velocidad del enemigo
 
@@ -31,10 +33,10 @@ public class patrullar : MonoBehaviour
     {
         while (true)
         {
-            // Calcular la dirección hacia el siguiente punto de la ruta
+            // Calcular la direcciï¿½n hacia el siguiente punto de la ruta
             Vector3 direccion = (ruta[indiceActual].position - transform.position).normalized;
 
-            // Determinar la dirección del movimiento actual
+            // Determinar la direcciï¿½n del movimiento actual
             if (direccion.x < 0) // Movimiento hacia la izquierda
             {
                 transform.localScale = new Vector3(1, 1, 1); // Invertir el local scale en el eje X
@@ -53,7 +55,7 @@ public class patrullar : MonoBehaviour
             // Si el objeto ha alcanzado el punto de la ruta actual, pasar al siguiente punto
             if (Vector3.Distance(transform.position, ruta[indiceActual].position) < 0.1f)
             {
-                indiceActual = (indiceActual + 1) % ruta.Length; // Avanzar al siguiente punto de forma cíclica
+                indiceActual = (indiceActual + 1) % ruta.Length; // Avanzar al siguiente punto de forma cï¿½clica
                 yield return new WaitForSeconds(Time_wait); // Esperar un segundo en cada punto antes de avanzar
             }
 
@@ -61,6 +63,16 @@ public class patrullar : MonoBehaviour
         }
     }
 
+
+    public void ActivarAnimacionPersecucion()
+    {
+        animator.SetBool(parametroPersecucion, true);
+    }
+
+    public void DesactivarAnimacionPersecucion()
+    {
+        animator.SetBool(parametroPersecucion, false);
+    }
 
     
 
@@ -83,17 +95,19 @@ public class patrullar : MonoBehaviour
 
     public void persecution_speed()
     {
-        aumentarVelocidad = true; // Aumentar la velocidad cuando el jugador colisiona con el collider trigger
+        aumentarVelocidad = true;
+        ActivarAnimacionPersecucion();
     }
 
     public void no_persecution_speed()
     {
-        aumentarVelocidad = false; // Restaurar la velocidad inicial cuando el jugador sale del collider trigger
+        aumentarVelocidad = false;
+        DesactivarAnimacionPersecucion();
     }
 
     public void CambiarRuta()
     {
-        // Lógica para cambiar de ruta
+        // Lï¿½gica para cambiar de ruta
         // Por ejemplo:
         int nuevaRutaIndex = (indiceActual + 1) % ruta.Length;
         indiceActual = nuevaRutaIndex;

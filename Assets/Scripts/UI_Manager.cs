@@ -21,11 +21,23 @@ public class UI_Manager : MonoBehaviour
     }
 
 
-    // Función para actualizar el puntaje en la UI
+    // Funciï¿½n para actualizar el puntaje en la UI
     public void ActualizarPuntaje()
     {
         // Encuentra el componente SystemSCORE y actualiza el texto con el puntaje obtenido
         Scoretext_endgame.text = "" + FindObjectOfType<SystemSCORE>().score.ToString();
+    }
+
+    void OnEnable()
+    {
+       PlayerHealth.CERO_VIDAS_Collider += UpdateHealthText;
+       PlayerHealth.AL_PERDER_VIDA += UpdateHealthText;
+    }
+
+    void OnDisable()
+    {
+        PlayerHealth.CERO_VIDAS_Collider -= UpdateHealthText;
+        PlayerHealth.AL_PERDER_VIDA -= UpdateHealthText;
     }
 
 

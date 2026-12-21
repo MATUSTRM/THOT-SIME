@@ -37,7 +37,7 @@ public class ControlesPlayer : MonoBehaviour
     public UnityEvent onJumpUnity;
 
     // EVENTOS ESTATICOS
-    public static event Action onShoot;
+
     public static event Action onJump;
 
     // PRIVATE
@@ -84,6 +84,7 @@ public class ControlesPlayer : MonoBehaviour
         movimientoAction?.action.Enable();
         saltoAction?.action.Enable();
         disparoAction?.action.Enable();
+        MetaController.AlLlegarAMeta += desactivar_controles;
     }
 
     private void OnDisable()
@@ -91,6 +92,7 @@ public class ControlesPlayer : MonoBehaviour
         movimientoAction?.action.Disable();
         saltoAction?.action.Disable();
         disparoAction?.action.Disable();
+        MetaController.AlLlegarAMeta -= desactivar_controles;
     }
 
     private void Update()
@@ -192,8 +194,8 @@ public class ControlesPlayer : MonoBehaviour
                 ForceMode2D.Impulse
             );
 
-            onShootUnity?.Invoke();
-            onShoot?.Invoke();
+            
+            
         }
     }
 
@@ -251,7 +253,12 @@ public class ControlesPlayer : MonoBehaviour
     {
         puedeSaltar = true;
     }
-
+    public void desactivar_controles()
+    {
+        desactivar_disparo();
+        desactivar_mover();
+        desactivar_salto();  
+    }
     public void desactivar_salto()
     {
         puedeSaltar = false;
