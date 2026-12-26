@@ -590,10 +590,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Panel Opciones
       objectReference: {fileID: 0}
-    - target: {fileID: 1776322185572967376, guid: f09589e0e3355f04ca6706bbce35eccc, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 2955755847792152094, guid: f09589e0e3355f04ca6706bbce35eccc, type: 3}
       propertyPath: m_Colors.m_NormalColor.b
       value: 0.34901962

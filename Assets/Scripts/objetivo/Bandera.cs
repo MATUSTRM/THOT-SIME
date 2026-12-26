@@ -1,4 +1,3 @@
-
 using System;
 using UnityEngine;
 
@@ -6,6 +5,9 @@ public class Bandera : MonoBehaviour
 {
     public bool recolectada = false;
     Animator anim;
+
+    [Header("SONIDO")]
+    public AudioClip sonidoRecoleccion;
 
     // EVENTO
     public event Action OnRecolectar;
@@ -21,6 +23,8 @@ public class Bandera : MonoBehaviour
         {
             recolectada = true;
             anim.Play("checkpointPaso");
+
+            SoundFXManager.instance.ReproducirSFX(sonidoRecoleccion);
 
             OnRecolectar?.Invoke();
         }

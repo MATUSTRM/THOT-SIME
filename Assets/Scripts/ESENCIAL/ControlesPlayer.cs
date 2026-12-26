@@ -84,7 +84,7 @@ public class ControlesPlayer : MonoBehaviour
         movimientoAction?.action.Enable();
         saltoAction?.action.Enable();
         disparoAction?.action.Enable();
-        MetaController.AlLlegarAMeta += desactivar_controles;
+        MetaController.OnMeta += desactivar_controles;
     }
 
     private void OnDisable()
@@ -92,7 +92,7 @@ public class ControlesPlayer : MonoBehaviour
         movimientoAction?.action.Disable();
         saltoAction?.action.Disable();
         disparoAction?.action.Disable();
-        MetaController.AlLlegarAMeta -= desactivar_controles;
+        MetaController.OnMeta -= desactivar_controles;
     }
 
     private void Update()

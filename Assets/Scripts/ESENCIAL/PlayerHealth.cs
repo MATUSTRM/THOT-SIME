@@ -76,7 +76,7 @@ public class PlayerHealth : MonoBehaviour
 
                 muertes_Player.aumentar_muerte();
                 cameraShaker.ShakeCamerasStronger();
-
+                SoundFXManager.instance.ReproducirSFX(splat);
                 CERO_VIDAS_Collider?.Invoke();
             }
         }
@@ -88,6 +88,7 @@ public class PlayerHealth : MonoBehaviour
         {
             playerHealth.valor--;
             transform.position = CheckPointSystem.instance.UltimaPos;
+            SoundFXManager.instance.ReproducirSFX(splat);
             if (playerHealth.valor <= 0)
             {
                 CERO_VIDAS_Collider?.Invoke();
